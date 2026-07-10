@@ -1,0 +1,232 @@
+%% Master CV - Vincent Brand
+%% Comprehensive overview of all competencies, experience, and achievements.
+%% Use as a master reference when tailoring role-specific CVs (cv/main_<company>.tex).
+%% This master version may exceed 2 pages; targeted CVs must be exactly 2.
+%%
+%% Compile with: lualatex main_example.tex
+%% (pdflatex often fails on modern MiKTeX with fontawesome5 font-expansion errors.)
+
+\documentclass[11pt,a4paper,sans]{moderncv}
+\moderncvstyle{banking}
+\moderncvcolor{blue}
+
+% Force both first and last name AND section headings to render in moderncv
+% blue (color1). Default banking on lualatex+MiKTeX leaves these black, which
+% looks inconsistent with the rest of the blue accent scheme.
+\renewcommand*{\firstnamestyle}[1]{{\fontsize{34}{36}\bfseries\upshape\color{color1}#1}}
+\renewcommand*{\lastnamestyle}[1]{{\fontsize{34}{36}\bfseries\upshape\color{color1}#1}}
+\renewcommand*{\sectionstyle}[1]{{\sectionfont\color{color1}#1}}
+
+\usepackage[utf8]{inputenc}
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    filecolor=magenta,
+    urlcolor=blue,
+    pdftitle={Vincent Brand - CV},
+    pdfpagemode=FullScreen,
+}
+\usepackage[scale=0.80]{geometry}
+\usepackage{needspace}
+\usepackage{import}
+
+% personal data
+\name{Vincent}{Brand}
+\address{Arnhem, Netherlands}{}{}
+\phone[mobile]{+31~6~38~35~36~44}
+\email{mail@vincentbrand.com}
+\extrainfo{\href{https://vincentbrand.com}{vincentbrand.com}} % TODO: add LinkedIn/GitHub URLs
+
+\begin{document}
+
+\makecvtitle
+
+% ============================================================
+%     PROFILE STATEMENT
+% ============================================================
+
+\vspace{6pt}
+\small{Technical leader and product owner with 10+ years at the intersection of full-stack development and AI-driven product development. Experienced in building and scaling agile teams in complex international environments (Netherlands, China, Germany, India, US), for scale-ups and large organisations alike. Combines hands-on engineering (Python, TypeScript, agentic AI systems with LLMs, MCP, and Claude Code) with strategic leadership. Author of \textit{Future Ready -- Set Your Mind to Tomorrow}, a book on strategy and adoption of (AI) technology.}
+
+% ============================================================
+%     CORE COMPETENCIES
+% ============================================================
+
+\section{Core Competencies}
+\vspace{1pt}
+\begin{itemize}
+
+\item \textbf{Agentic AI \& LLM engineering}: agentic system design, MCP, Claude Code, CrewAI, RAG, agent memory; vector search with Weaviate, Qdrant, and PGVector, applied in production matching at RecruitNow.
+
+\item \textbf{Product ownership \& strategy}: PSPO I certified; stakeholder and customer management, roadmapping, steering development teams, prototyping new techniques (AI, LLMs, vector embeddings).
+
+\item \textbf{Full-stack engineering}: Python, TypeScript/JavaScript (Vue3, Angular, NodeJS), PHP/Laravel, Rust; MySQL, Postgres; Docker; Git.
+
+\item \textbf{Technical leadership}: built and scaled teams up to 12 developers; hiring, coaching juniors, org transitions from outsourcing to in-house.
+
+\item \textbf{Domains}: recruitment SaaS, energy (Alliander), government (Rijkswaterstaat), biotech AI, e-commerce, automotive platforms.
+
+\end{itemize}
+
+% ============================================================
+%     PROFESSIONAL EXPERIENCE
+% ============================================================
+
+\section{Professional Experience}
+\vspace{3pt}
+\begin{itemize}
+
+\item{\cventry{2025--Present}{Product Owner AI \& Innovatie}{RecruitNow}{Amersfoort, Netherlands}{}{\vspace{1pt}
+\begin{itemize}
+    \item Drive new techniques and AI-driven solutions on a SaaS platform for the recruitment industry, in collaboration with multiple stakeholders and customers
+    \item Devised a new candidate/job matching approach based on vector embeddings
+    \item Steer the development team; agile/scrum, Jira, prototyping with AI/LLMs
+\end{itemize}}}
+
+\vspace{3pt}
+
+\item{\cventry{2025--Present}{Freelance AI Engineer / Technical Lead}{Moonlight Array}{Arnhem, Netherlands}{}{\vspace{1pt}
+\begin{itemize}
+    \item Translate business processes into autonomous, AI-driven workflows and coach teams to scale these systems independently
+    \item Built a customised OpenClaw variant (\href{https://www.getyouraido.com}{getyouraido.com}) using agentic tooling including Claude Code
+    \item Built OxidDB, a database written from scratch in Rust
+    \item Stack: LLMs, PGVector, Weaviate, Qdrant, Python, Rust, Docker, ML
+\end{itemize}}}
+
+\vspace{3pt}
+
+\item{\cventry{2023--2025}{Senior Consultant}{RawWorks}{Odijk, Netherlands}{}{\vspace{1pt}
+IT consultancy; client assignments across the Netherlands:
+\begin{itemize}
+    \item \textbf{Fidds} (Breukelen, 2024): full-stack development (Python, Angular) on a Kubernetes-based cloud data platform; drove organisational improvements in product and team structure; coached junior developers
+    \item \textbf{Rijkswaterstaat} (Utrecht, 2024): full-stack development on a prototype data platform that had to meet explicit goals to earn continued investment
+    \item \textbf{Alliander} (Arnhem/Amsterdam, 2023): senior full-stack developer on an internal tool for managing customer-facing products and services; NodeJS, Directus, TypeScript, Python, Vue3
+\end{itemize}}}
+
+\vspace{3pt}
+
+\needspace{5\baselineskip}
+\item{\cventry{2022--2023}{Founder / Owner}{Ripple Media Solutions}{Shanghai, China}{}{\vspace{1pt}
+\begin{itemize}
+    \item Founded a consultancy built around a self-written platform generating apps and websites from a single system (WeChat API, Laravel, VueJS)
+\end{itemize}}}
+
+\vspace{3pt}
+
+\needspace{5\baselineskip}
+\item{\cventry{2021--2023}{Technical Lead}{Ainnocence}{Shanghai, China}{}{\vspace{1pt}
+\begin{itemize}
+    \item Biotech AI startup; grew from senior developer (Vue3, Python) into organisational and management responsibilities, including ISO-norm implementation
+    \item Platform received a \$4M investment from the Bill Gates Foundation
+\end{itemize}}}
+
+\vspace{3pt}
+
+\needspace{5\baselineskip}
+\item{\cventry{2021}{Product Owner / Development Lead}{Clienk}{Shanghai, China}{}{\vspace{1pt}
+\begin{itemize}
+    \item Developed and launched Clienk's mobile service agent integrating WeChat, WhatsApp, Telegram, Instagram, Facebook, and PBX telephony
+\end{itemize}}}
+
+\vspace{3pt}
+
+\needspace{5\baselineskip}
+\item{\cventry{2021}{Global Product Manager (interim)}{LeonCycle}{Shanghai, China}{}{\vspace{1pt}
+\begin{itemize}
+    \item First technical hire; structured an e-commerce organisation active in 8 countries to run without outsourcing
+    \item Rolled out a Magento2 cloud instance successfully in 2 weeks
+\end{itemize}}}
+
+\vspace{3pt}
+
+\needspace{5\baselineskip}
+\item{\cventry{2019--2021}{Technical Director}{AskJerry (Pernod Ricard)}{Shanghai, China}{}{\vspace{1pt}
+\begin{itemize}
+    \item Led the transition from outsourcing to an in-house team: protocols and workflows for all technical procedures, hiring, replacing vendor services with internal solutions
+\end{itemize}}}
+
+\vspace{3pt}
+
+\needspace{5\baselineskip}
+\item{\cventry{2016--2019}{Frontend Product Lead}{Modix}{Shanghai, China}{}{\vspace{1pt}
+\begin{itemize}
+    \item Led a team of 12 frontend developers on a leading automotive IT platform (Volvo, Ferrari, Lexus, Nissan, BMW, Mercedes)
+    \item Launched 260 websites in parallel without a single launch-moment problem
+\end{itemize}}}
+
+\vspace{3pt}
+
+\needspace{5\baselineskip}
+\item{\cventry{2015--2016}{Frontend Lead}{TMO Group}{Shanghai, China}{}{\vspace{1pt}
+\begin{itemize}
+    \item Oversaw all frontend development, led the frontend team, and coached junior developers while staying hands-on
+\end{itemize}}}
+
+\end{itemize}
+
+% ============================================================
+%     EDUCATION
+% ============================================================
+
+\needspace{5\baselineskip}
+\section{Education}
+\vspace{1pt}
+\begin{itemize}
+
+\item{\cventry{2025--2027}{Master Applied Data Science (in progress)}{HAN University of Applied Sciences}{Netherlands}{}{}}
+
+\vspace{3pt}
+
+\item{\cventry{2008--2012}{Bachelor Communication \& Multimedia Design}{HAN University of Applied Sciences}{Netherlands}{}{}}
+
+\vspace{3pt}
+
+\item{\cventry{2004--2008}{MBO Multimedia Vormgever}{Rijn IJssel}{Arnhem, Netherlands}{}{}}
+
+\end{itemize}
+
+% ============================================================
+%     LANGUAGES
+% ============================================================
+
+\section{Languages}
+\vspace{1pt}
+\begin{itemize}
+\item Dutch (native), English (fluent), Mandarin Chinese (working proficiency).
+\end{itemize}
+
+% ============================================================
+%     CERTIFICATIONS
+% ============================================================
+
+\section{Certifications}
+\vspace{1pt}
+\begin{itemize}
+\item \textbf{Professional Scrum Product Owner I (PSPO I)} -- Scrum.org (2024).
+\item \textbf{Generative AI Fundamentals} -- Databricks Academy Accreditation (2025).
+\item \textbf{AI Fluency (Framework \& Foundations; Capabilities and Limitations; for Educators)} -- Anthropic (2026).
+\item 25+ DeepLearning.AI courses on agents, MCP, Claude Code, CrewAI, RAG, vector databases, and LLM training (2024--2026).
+\end{itemize}
+
+% ============================================================
+%     PUBLICATIONS
+% ============================================================
+
+\section{Publications}
+\vspace{1pt}
+\begin{itemize}
+\item Vincent Brand. \textit{Future Ready -- Set Your Mind to Tomorrow}. Book on strategy and adoption of (AI) technology.
+\end{itemize}
+
+% ============================================================
+%     REFERENCES
+% ============================================================
+
+\section{References}
+\vspace{1pt}
+\begin{itemize}
+\item{Available upon request.}
+\end{itemize}
+
+\end{document}
