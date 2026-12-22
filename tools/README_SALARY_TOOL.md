@@ -39,8 +39,8 @@ The tool expects `salary_data.json` with this structure:
       }
     },
     {
-      "company": "Alliander N.V.",
-      "city": "Arnhem",
+      "company": "ASML N.V.",
+      "city": "Veldhoven",
       "categories": {
         "all_employees": { "count": 200, "index": 105.2 }
       }
@@ -111,8 +111,8 @@ Start with an empty template and add companies as you research them:
 
 ```bash
 python salary_lookup.py "Coolblue"
-python salary_lookup.py "Alliander" --city "Arnhem"
-python salary_lookup.py "RecruitNow" --json
+python salary_lookup.py "ASML" --city "Veldhoven"
+python salary_lookup.py "bol" --json
 python salary_lookup.py --list-all
 ```
 

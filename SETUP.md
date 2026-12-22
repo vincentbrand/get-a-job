@@ -62,9 +62,15 @@ The CV compiles with `lualatex` (pdflatex often fails on modern MiKTeX installs 
 
 If `pdftotext` is missing, `/apply` skips the mechanical check with a warning and falls back to a visual keyword review — everything else works normally.
 
-## 2. Clone
+## 2. Clone and initialize the profile files
 
-This is Vincent's personal fork (localized for the Dutch market) of [MadsLorentzen/ai-job-search](https://github.com/MadsLorentzen/ai-job-search). Clone it wherever you work; the profile files are already populated.
+This is a Dutch-market fork of [MadsLorentzen/ai-job-search](https://github.com/MadsLorentzen/ai-job-search). The personal profile files are gitignored, so a fresh clone doesn't have them — anonymous placeholder templates live in `profile-templates/`. Copy them into place:
+
+```bash
+make init-profile
+```
+
+This creates `CLAUDE.md`, the profile skill files, `search-queries.md`, `cv/main_example.tex`, and the tracker CSV — skipping any that already exist, so it is safe to re-run and will never overwrite a populated profile.
 
 ## 3. Install job search CLI dependencies
 
